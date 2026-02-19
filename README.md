@@ -34,8 +34,8 @@
 ### installation
 
 1. install a userscript manager like [**tampermonkey**](https://www.tampermonkey.net/) or [**violentmonkey**](https://violentmonkey.github.io/).
-2. create a **new script** in the manager dashboard.
-3. paste the code from [script.user.js](script.user.js) and save.
+2. [**click here to install tiktok-video-exporter**](https://github.com/gergogyulai/tiktok-exporter/raw/main/tiktok-exporter.user.js)
+3. confirm the installation in the tab that opens.
 4. refresh tiktok.com and look for the **⬇ export videos** button in the bottom-right.
 
 ### quick start
