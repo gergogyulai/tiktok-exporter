@@ -1,6 +1,6 @@
 <div align="center">
     <p>
-        <strong>tiktok-video-exporter</strong>
+        <strong>tiktok-exporter</strong>
         <br/>
         preserve your curation history before it vanishes
     </p>
@@ -16,7 +16,7 @@
     <br/>
 </div>
 
-**tiktok-video-exporter** is a minimal userscript that lets you own your data. it captures metadata from your likes, favorites, and reposts so your curation remains searchable even when videos disappear or you decide to remove them.
+**tiktok-exporter** is a minimal userscript that lets you own your data. it captures metadata from your likes, favorites, and reposts so your curation remains searchable even when videos disappear or you decide to remove them.
 
 ### motivation
 **information preservation is the primary goal.** on a platform as volatile as tiktok, your history is fragile. this tool exists to:
