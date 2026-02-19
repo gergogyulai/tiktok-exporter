@@ -1,6 +1,5 @@
 // ==UserScript==
 // @name         TikTok Exporter
-// @namespace    https://github.com/gabireze/tiktok-all-liked-videos-remover
 // @version      1.0.0
 // @description  Export a list of your liked, favorited, or reposted TikTok videos as JSON or CSV
 // @author       Based on TikTok All Liked Videos Remover by gabireze
